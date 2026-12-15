@@ -10,7 +10,7 @@ I am interested in artificial intelligence, software engineering, and the inters
 
 ## Featured Projects
 
-### 01. Enterprise Network Simulation
+### 01. [Enterprise Network Simulation](https://github.com/rubalmansour/enterprise-network-simulation)
 
 Designed and simulated a network infrastructure for a software company with approximately 60 users using Cisco Packet Tracer.
 
