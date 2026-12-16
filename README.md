@@ -59,7 +59,24 @@ A software engineering project exploring AI-assisted architectural design based 
 
 ---
 
-### 04. Database Design and SQL
+### 04. [Samaa Mobile — Cybersecurity Risk Assessment](https://github.com/rubalmansour/samaa-mobile-showcase)
+
+A cybersecurity case study assessing information security risks and developing mitigation strategies for a fictional e-commerce company.
+
+**Key features**
+
+- Qualitative and quantitative risk assessment
+- 5 × 5 risk matrix
+- Financial risk analysis (SLE & ALE)
+- Security control recommendations
+- Cost–benefit and residual risk analysis
+- NIST CSF 2.0 mapping
+
+**Skills:** Cybersecurity, Risk Management, Security Policy Analysis, Risk Modeling, Microsoft Excel
+
+**Course:** Information & Cybersecurity
+
+### 05. Database Design and SQL
 
 Academic database projects covering relational database design and SQL operations.
 
