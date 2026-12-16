@@ -26,7 +26,7 @@ Designed and simulated a network infrastructure for a software company with appr
 
 ---
 
-### 02. [PUCKY — E-Commerce Web Application](https://github.com/rubalmansour/pucky-ecommerce)
+### 02. [PUCKY — E-Commerce Web Application](https://github.com/rubalmansour/pucky-showcase)
 
 A full-stack e-commerce application that allows users to explore candy products, customize their own candy boxes, and simulate online orders.
 
@@ -42,7 +42,7 @@ A full-stack e-commerce application that allows users to explore candy products,
 
 ---
 
-### 03. Forma — AI Architectural Design Inspiration System
+[### 03. Forma — AI Architectural Design Inspiration System](https://github.com/rubalmansour/forma-showcase)
 
 A software engineering project exploring AI-assisted architectural design based on user preferences, space requirements, and budget.
 
