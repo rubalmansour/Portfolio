@@ -76,7 +76,7 @@ A cybersecurity case study assessing information security risks and developing m
 
 **Course:** Information & Cybersecurity
 
-### 05. Database Design and SQL
+### 05. [Online Store Database — Database Design and SQL](https://github.com/rubalmansour/online-store-database)
 
 Academic database projects covering relational database design and SQL operations.
 
